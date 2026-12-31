@@ -3,7 +3,6 @@ from pathlib import Path
 import numpy as np
 import streamlit as st
 import joblib
-import tensorflow as tf
 from PIL import Image
 from skimage.feature import local_binary_pattern, hog
 from skimage.color import rgb2gray, rgb2hsv
