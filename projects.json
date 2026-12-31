@@ -1,0 +1,8 @@
+{
+  "Somali Waste Classification": {
+    "model_file": "best_model.joblib",
+    "model_type": "engineered_ml",
+    "class_file": "class_names.json",
+    "selected_model": "ML2-RandomForest"
+  }
+}
